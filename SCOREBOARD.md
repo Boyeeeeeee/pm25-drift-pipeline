@@ -4,7 +4,7 @@ Every logged forecast that already has an actual, model against persistence (tom
 
 ## Summary
 
-- Forecasts logged: 186; scored: 184; actuals through 2026-12-06
+- Forecasts logged: 190; scored: 184; actuals through 2026-12-06
 - Model MAE: 6.03   Persistence MAE: 6.31   Difference (persistence minus model): +0.27
 - Model closer on 94 of 184 forecasts, persistence on 90, ties 0
 - Rule 2 over the last 14 days (n=52, as of 2026-12-06): model 6.26, persistence 6.51, **ALERT=False**
