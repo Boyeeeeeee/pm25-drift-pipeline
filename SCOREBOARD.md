@@ -4,10 +4,10 @@ Every logged forecast that already has an actual, model against persistence (tom
 
 ## Summary
 
-- Forecasts logged: 235; scored: 228; actuals through 2026-12-19
-- Model MAE: 7.30   Persistence MAE: 7.22   Difference (persistence minus model): -0.07
-- Model closer on 108 of 228 forecasts, persistence on 120, ties 0
-- Rule 2 over the last 14 days (n=48, as of 2026-12-19): model 12.82, persistence 11.26, **ALERT=True**
+- Forecasts logged: 239; scored: 232; actuals through 2026-12-20
+- Model MAE: 7.57   Persistence MAE: 7.45   Difference (persistence minus model): -0.12
+- Model closer on 109 of 232 forecasts, persistence on 123, ties 0
+- Rule 2 over the last 14 days (n=48, as of 2026-12-20): model 13.44, persistence 11.84, **ALERT=True**
 
 ## By forecast day
 
@@ -74,15 +74,16 @@ Every logged forecast that already has an actual, model against persistence (tom
 | 2026-12-17 | 3 | 11.00 | 7.93 |
 | 2026-12-18 | 3 | 14.71 | 10.60 |
 | 2026-12-19 | 3 | 29.87 | 26.57 |
+| 2026-12-20 | 4 | 23.00 | 20.58 |
 
 ## By station
 
 | Station | Forecasts | Model MAE | Persistence MAE |
 |---|---|---|---|
-| Agege Redline Train Station | 61 | 7.86 | 7.80 |
-| Dolphin Estate - Lagos | 45 | 6.67 | 6.79 |
-| Justrite - Ogolonto | 61 | 7.36 | 7.50 |
-| Oshodi Bus Terminal 3 | 61 | 7.13 | 6.68 |
+| Agege Redline Train Station | 62 | 8.06 | 7.92 |
+| Dolphin Estate - Lagos | 46 | 6.92 | 6.96 |
+| Justrite - Ogolonto | 62 | 8.09 | 8.20 |
+| Oshodi Bus Terminal 3 | 62 | 7.03 | 6.60 |
 
 ## By model version (training date)
 
@@ -97,12 +98,16 @@ Every logged forecast that already has an actual, model against persistence (tom
 | 2026-11-14 | 28 | 6.13 | 5.78 |
 | 2026-11-21 | 48 | 6.44 | 6.54 |
 | 2026-12-06 | 32 | 11.53 | 10.46 |
-| 2026-12-13 | 12 | 15.38 | 12.62 |
+| 2026-12-13 | 16 | 17.28 | 14.61 |
 
 ## Every scored forecast, newest first
 
 | Day | Station | Forecast | Persistence | Actual | Model err | Persistence err | Closer |
 |---|---|---|---|---|---|---|---|
+| 2026-12-20 | Agege Redline Train Station | 98.7 | 104.0 | 119.0 | 20.3 | 15.0 | persistence |
+| 2026-12-20 | Dolphin Estate - Lagos | 71.8 | 75.6 | 89.9 | 18.1 | 14.3 | persistence |
+| 2026-12-20 | Justrite - Ogolonto | 158.9 | 161.0 | 212.0 | 53.1 | 51.0 | persistence |
+| 2026-12-20 | Oshodi Bus Terminal 3 | 114.4 | 117.0 | 115.0 | 0.6 | 2.0 | model |
 | 2026-12-19 | Agege Redline Train Station | 81.1 | 86.4 | 104.0 | 22.9 | 17.6 | persistence |
 | 2026-12-19 | Justrite - Ogolonto | 115.9 | 118.0 | 161.0 | 45.1 | 43.0 | persistence |
 | 2026-12-19 | Oshodi Bus Terminal 3 | 95.3 | 97.9 | 117.0 | 21.7 | 19.1 | persistence |
